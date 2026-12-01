@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Segoe UI, Nirmala UI, sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect width="760" height="420" fill="#f8fafc"/>
+  <!-- columns -->
+  <rect x="20" y="15" width="200" height="50" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="120" y="45" text-anchor="middle" font-weight="bold" fill="#075985">MCP সার্ভার</text>
+  <rect x="280" y="15" width="200" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="380" y="38" text-anchor="middle" font-weight="bold" fill="#92400e">Client অ্যাপ</text>
+  <text x="380" y="55" text-anchor="middle" font-size="11" fill="#92400e">(অনুবাদক / adapter)</text>
+  <rect x="540" y="15" width="200" height="50" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="640" y="45" text-anchor="middle" font-weight="bold" fill="#9d174d">AI মডেল API</text>
+  <line x1="120" y1="65" x2="120" y2="405" stroke="#94a3b8" stroke-dasharray="5"/>
+  <line x1="380" y1="65" x2="380" y2="405" stroke="#94a3b8" stroke-dasharray="5"/>
+  <line x1="640" y1="65" x2="640" y2="405" stroke="#94a3b8" stroke-dasharray="5"/>
+  <!-- 1 -->
+  <line x1="378" y1="100" x2="122" y2="100" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="250" y="92" text-anchor="middle">১. tools/list (কী কী আছে?)</text>
+  <!-- 2 -->
+  <line x1="382" y1="145" x2="638" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="137" text-anchor="middle">২. প্রশ্ন + tool তালিকা</text>
+  <!-- 3 -->
+  <line x1="638" y1="185" x2="382" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="177" text-anchor="middle">৩. "add(2,3) কল করো"</text>
+  <!-- 4 -->
+  <line x1="378" y1="235" x2="122" y2="235" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="250" y="227" text-anchor="middle">৪. tools/call add {a:2, b:3}</text>
+  <line x1="122" y1="268" x2="378" y2="268" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="250" y="288" text-anchor="middle">ফল: 5</text>
+  <!-- 5 -->
+  <line x1="382" y1="320" x2="638" y2="320" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="312" text-anchor="middle">৫. tool-এর ফল: 5</text>
+  <!-- 6 -->
+  <line x1="638" y1="360" x2="382" y2="360" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="352" text-anchor="middle">৬. "যোগফল 5"</text>
+  <text x="380" y="403" text-anchor="middle" font-size="11" fill="#475569">মডেল নিজে tool চালায় না, শুধু বলে। চালায় client।</text>
+</svg>

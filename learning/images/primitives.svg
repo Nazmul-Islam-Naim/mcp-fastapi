@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" font-family="Segoe UI, Nirmala UI, sans-serif" font-size="14">
+  <rect width="760" height="240" fill="#f8fafc"/>
+  <g>
+    <rect x="20" y="20" width="220" height="200" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="130" y="52" text-anchor="middle" font-weight="bold" font-size="18" fill="#92400e">TOOL</text>
+    <text x="130" y="85" text-anchor="middle">কাজ করে (action)</text>
+    <text x="130" y="115" text-anchor="middle">কল করে: AI মডেল</text>
+    <text x="130" y="145" text-anchor="middle" font-family="Consolas, monospace" font-size="13">@mcp.tool()</text>
+    <text x="130" y="185" text-anchor="middle" font-size="13">যেমন: add(2, 3) → 5</text>
+  </g>
+  <g>
+    <rect x="270" y="20" width="220" height="200" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="380" y="52" text-anchor="middle" font-weight="bold" font-size="18" fill="#1e40af">RESOURCE</text>
+    <text x="380" y="85" text-anchor="middle">ডেটা পড়ে (read-only)</text>
+    <text x="380" y="115" text-anchor="middle">পড়ে: অ্যাপ / ইউজার</text>
+    <text x="380" y="145" text-anchor="middle" font-family="Consolas, monospace" font-size="13">@mcp.resource(uri)</text>
+    <text x="380" y="185" text-anchor="middle" font-size="13">যেমন: greeting://Rahim</text>
+  </g>
+  <g>
+    <rect x="520" y="20" width="220" height="200" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+    <text x="630" y="52" text-anchor="middle" font-weight="bold" font-size="18" fill="#9d174d">PROMPT</text>
+    <text x="630" y="85" text-anchor="middle">টেমপ্লেট (template)</text>
+    <text x="630" y="115" text-anchor="middle">বেছে নেয়: ইউজার</text>
+    <text x="630" y="145" text-anchor="middle" font-family="Consolas, monospace" font-size="13">@mcp.prompt()</text>
+    <text x="630" y="185" text-anchor="middle" font-size="13">যেমন: review_code(code)</text>
+  </g>
+</svg>

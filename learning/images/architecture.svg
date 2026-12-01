@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Segoe UI, Nirmala UI, sans-serif" font-size="14">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect width="760" height="300" fill="#f8fafc"/>
+  <rect x="20" y="30" width="330" height="240" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="185" y="55" text-anchor="middle" font-weight="bold" fill="#075985">HOST (Claude Code / Desktop)</text>
+  <rect x="55" y="95" width="130" height="60" rx="8" fill="#fff" stroke="#0284c7"/><text x="120" y="130" text-anchor="middle">AI Model</text>
+  <rect x="55" y="180" width="130" height="60" rx="8" fill="#fff" stroke="#0284c7"/><text x="120" y="215" text-anchor="middle">MCP Client</text>
+  <line x1="120" y1="180" x2="120" y2="157" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="410" y="30" width="330" height="240" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="575" y="55" text-anchor="middle" font-weight="bold" fill="#166534">MCP SERVER (server.py)</text>
+  <rect x="440" y="80" width="270" height="48" rx="8" fill="#fff" stroke="#16a34a"/><text x="575" y="109" text-anchor="middle">Tool: add(a, b)</text>
+  <rect x="440" y="140" width="270" height="48" rx="8" fill="#fff" stroke="#16a34a"/><text x="575" y="169" text-anchor="middle">Resource: greeting://{name}</text>
+  <rect x="440" y="200" width="270" height="48" rx="8" fill="#fff" stroke="#16a34a"/><text x="575" y="229" text-anchor="middle">Prompt: review_code(code)</text>
+  <line x1="185" y1="210" x2="408" y2="210" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="408" y1="190" x2="187" y2="190" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="297" y="182" text-anchor="middle" font-size="12" fill="#334155">JSON-RPC</text>
+  <text x="297" y="232" text-anchor="middle" font-size="12" fill="#334155">stdio / HTTP</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Segoe UI, Nirmala UI, sans-serif" font-size="14">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect width="760" height="300" fill="#f8fafc"/>
+  <text x="190" y="28" text-anchor="middle" font-weight="bold" font-size="16">stdio (লোকাল)</text>
+  <rect x="30" y="45" width="320" height="230" rx="12" fill="#fff" stroke="#0284c7" stroke-width="2"/>
+  <text x="190" y="72" text-anchor="middle" font-size="12" fill="#475569">একই কম্পিউটার</text>
+  <rect x="50" y="95" width="120" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7"/><text x="110" y="125" text-anchor="middle">Client</text>
+  <rect x="210" y="95" width="120" height="50" rx="8" fill="#dcfce7" stroke="#16a34a"/><text x="270" y="125" text-anchor="middle">Server</text>
+  <line x1="170" y1="120" x2="208" y2="120" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="190" y="175" text-anchor="middle" font-size="13">client সার্ভারকে subprocess</text>
+  <text x="190" y="195" text-anchor="middle" font-size="13">হিসেবে চালায়; stdin/stdout</text>
+  <text x="190" y="235" text-anchor="middle" font-size="13" fill="#b91c1c">print() করবেন না!</text>
+  <text x="570" y="28" text-anchor="middle" font-weight="bold" font-size="16">Streamable HTTP (রিমোট)</text>
+  <rect x="410" y="45" width="320" height="230" rx="12" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+  <text x="570" y="72" text-anchor="middle" font-size="12" fill="#475569">নেটওয়ার্ক / ইন্টারনেট</text>
+  <rect x="430" y="95" width="120" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7"/><text x="490" y="125" text-anchor="middle">Client</text>
+  <rect x="590" y="95" width="120" height="50" rx="8" fill="#dcfce7" stroke="#16a34a"/><text x="650" y="125" text-anchor="middle">Server</text>
+  <line x1="550" y1="120" x2="588" y2="120" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="570" y="175" text-anchor="middle" font-size="13">সার্ভার ওয়েব সার্ভার হিসেবে চলে</text>
+  <text x="570" y="195" text-anchor="middle" font-size="13" font-family="Consolas, monospace">http://127.0.0.1:8000/mcp</text>
+  <text x="570" y="235" text-anchor="middle" font-size="13" fill="#166534">একাধিক ইউজার, ডিপ্লয়যোগ্য</text>
+</svg>
